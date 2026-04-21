@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[563,["/propozice-g-mar-next/_next/static/chunks/01q4wyq.4b2dc.js","/propozice-g-mar-next/_next/static/chunks/145y_nd_yz.sq.js"],"ViewportBoundary"]
+3:I[563,["/propozice-g-mar-next/_next/static/chunks/01q4wyq.4b2dc.js","/propozice-g-mar-next/_next/static/chunks/145y_nd_yz.sq.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[47010,["/propozice-g-mar-next/_next/static/chunks/01q4wyq.4b2dc.js","/propozice-g-mar-next/_next/static/chunks/145y_nd_yz.sq.js"],"IconMark"]
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"G-MAR s.r.o. — Výměníky tepla | Karlovy Vary"}],["$","meta","1",{"name":"description","content":"Výroba, prodej a servis deskových výměníků tepla, regulačních kohoutů a výměníkových stanic. Od roku 1994. Karlovy Vary, Praha, Brno, Ostrava."}],["$","link","2",{"rel":"icon","href":"/propozice-g-mar-next/favicon.ico?favicon.0x3dzn~oxb6tn.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L5","3",{}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"GtGTYT2sEpBpLjjJAj0md"}
